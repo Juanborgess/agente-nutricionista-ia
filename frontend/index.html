@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriAgent Pro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <div class="app-wrapper">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2>CONSULTAS</h2>
+                <button id="new-chat-btn" class="new-chat-btn">
+                    <i class="fa-solid fa-plus"></i> Nova
+                </button>
+            </div>
+            <div id="sessions-list" class="sessions-list">
+                </div>
+        </aside>
+
+        <main class="main-container">
+            <header>
+                <button id="menu-toggle" class="menu-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+                <div class="logo-area">
+                    <i class="fa-solid fa-dna pulse-icon"></i>
+                    <h1>NUTRI<span class="highlight">AGENT</span></h1>
+                </div>
+                <div class="status-indicator">
+                    <span class="status-dot"></span> ONLINE
+                </div>
+            </header>
+
+            <div id="chat-window" class="chat-window">
+                <div class="message ai-message">
+                    <div class="avatar"><i class="fa-solid fa-robot"></i></div>
+                    <div class="bubble">
+                        Olá! Sou seu Nutricionista Esportivo. 
+                        <br>Selecione uma consulta anterior ou inicie uma nova para começarmos sua avaliação.
+                    </div>
+                </div>
+            </div>
+
+            <div class="input-area">
+                <form id="chat-form">
+                    <input type="text" id="user-input" placeholder="Digite sua mensagem..." autocomplete="off" required>
+                    <button type="submit" id="send-btn"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
