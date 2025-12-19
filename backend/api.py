@@ -7,7 +7,8 @@ from backend.prompts import SYSTEM_PROMPT
 from backend.agent import knowledge_base, calcular_hidratacao, calcular_macros, calcular_tmb_mifflin
 import backend.db as db
 from fastapi.staticfiles import StaticFiles
-from fastapi.responses import FileResponse  
+from fastapi.responses import FileResponse 
+from fastapi import Response
 import os
 
 db.init_db()
@@ -83,6 +84,9 @@ def delete_session_endpoint(session_id: str):
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
 
+@app.get("/serviceworker.js")
+async def empty_sw():
+    return Response(content="", media_type="application/javascript")
 
 @app.get("/sessions")
 def get_sessions():
